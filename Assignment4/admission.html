@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKTE | Admission</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">🎓</span><span><strong>DKTE</strong><small>Textile & Engineering Institute, Ichalkaranji</small></span></a>
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a><a class="active" href="admission.html">Admission</a><a href="contact.html">Contact</a><a class="nav-login" href="login.html">Login</a></nav>
+  </header>
+  <main>
+    <section class="page-banner"><h1>Admission</h1></section>
+    <section class="section form-section">
+      <form class="main-form" action="#" method="post">
+        <h2>Student Details</h2>
+        <label for="fullname">Full Name </label><input id="fullname" name="fullname" type="text" placeholder="Enter your full name" required>
+        <label for="email">Email Address </label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="phone">Phone Number </label><input id="phone" name="phone" type="tel" placeholder="Enter your phone number" pattern="[0-9]{10}" title="Enter a 10-digit phone number" required>
+        <label for="course">Select Course </label><select id="course" name="course" required><option value="">-- Select a Course --</option><option>Computer Science & Engineering</option><option>AI & Data Science</option><option>Mechanical Engineering</option><option>Civil Engineering</option><option>Electrical Engineering</option><option>Textile Technology</option></select>
+        <label for="address">Address </label><textarea id="address" name="address" rows="4" placeholder="Enter your address" required></textarea>
+        <button class="btn btn-primary form-button" type="submit">Submit Enquiry</button>
+   
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><h3>DKTE Society's Textile & Engineering Institute</h3><p>Rajwada, Ichalkaranji, Maharashtra - 416115</p><p>Phone: 0230-2421300 | <a href="https://www.dkte.ac.in/" target="_blank" rel="noopener">Official website</a></p><p class="copyright">© 2026 DKTE. Student website project.</p></footer>
+</body>
+</html>
